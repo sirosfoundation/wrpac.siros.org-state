@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the registrar's public site into _site/.
 
-Inputs (this repository): deployment/register.json, deployment/public/*,
+The parties come from the published register, deployment/public/register.json
+(its wallet_relying_parties). Other inputs: deployment/public/*,
 deployment/{ca,registrar}.pem, clients/<id>/*, site/layout.html, site/static/.
 
 URL layout (deterministic, keyed by client id):
@@ -94,7 +95,7 @@ def link(href, text=None):
 def current_entries(register):
     """One entry per client id: the non-superseded one, else the latest issued."""
     by_id = {}
-    for e in register.get("entries", {}).values():
+    for e in register.get("wallet_relying_parties", []):
         cid = e.get("client_id")
         if not cid:
             continue
@@ -125,15 +126,15 @@ def main():
     shutil.copy("CNAME", f"{OUT}/CNAME")
     open(f"{OUT}/.nojekyll", "w").close()
 
-    have_deployment = os.path.isfile("deployment/register.json")
+    have_deployment = os.path.isfile("deployment/public/register.json")
     if have_deployment:
         for name in sorted(os.listdir("deployment/public")):
             shutil.copy(f"deployment/public/{name}", f"{OUT}/{name}")
         for name in ("ca.pem", "registrar.pem"):
             shutil.copy(f"deployment/{name}", f"{OUT}/{name}")
-        register = json.load(open("deployment/register.json"))
+        register = json.load(open("deployment/public/register.json"))
     else:
-        register = {"entries": {}}
+        register = {"wallet_relying_parties": []}
 
     clients = []
     for cid, e in current_entries(register).items():
