@@ -23,8 +23,8 @@
       ],
       "StatusDeterminationApproach": "http://uri.etsi.org/TrstSvc/TrustedList/StatusDetn/EUappropriate",
       "SchemeTerritory": "SE",
-      "ListIssueDateTime": "2026-12-05T00:45:35Z",
-      "NextUpdate": "2027-03-05T00:45:35Z",
+      "ListIssueDateTime": "2026-12-05T22:51:39Z",
+      "NextUpdate": "2027-03-05T22:51:39Z",
       "DistributionPoints": [
         "https://wrpac.siros.org/lote.json"
       ]
@@ -121,7 +121,7 @@
                   }
                 ],
                 "X509SubjectNames": [
-                  "CN=SIROS Registration Certificate Provider,O=SIROS Foundation,C=SE,2.5.4.97=#130f4e545253452d524547495354524152"
+                  "CN=SIROS Registration Certificate Provider,O=SIROS Foundation,C=SE,2.5.4.97=NTRSE-REGISTRAR"
                 ]
               },
               "ServiceTypeIdentifier": "https://uri.etsi.org/19475/Svctype/WRPRegistrationCertificateProvider",
