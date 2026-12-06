@@ -10,7 +10,8 @@ sole bypass.
 | `deployment/register.json` | the register: entries, CRL number, status indices, key *references* (never a PIN) |
 | `deployment/ca.pem`, `deployment/registrar.pem` | the Access CA and registration certificate provider certificates; their keys are on the HSM |
 | `deployment/issued/<serial>.pem` | every WRPAC ever issued |
-| `deployment/public/` | what https://wrpac.siros.org/ serves: `crl.der`, `status-list.jwt`, `register.json`, `lote.json`, `tsl.xml` |
+| `deployment/public/` | what https://wrpac.siros.org/ serves: `crl.der`, `status-list.jwt`, `register.json` |
+| `trust-lists/` | the signed TS 119 602 trust lists and `signer.pem`, written by the trust-lists workflow; served at /trust-lists/ |
 | `clients/<id>/wrpac.pem`, `clients/<id>/wrprc.jwt` | current certificates per registered party |
 
 Nothing in this repository is secret. With the keys on a PKCS#11 token the tool
