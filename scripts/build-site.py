@@ -56,6 +56,8 @@ LOTE_TYPES = {
 TOOL = '<a href="https://github.com/sirosfoundation/siros-wrpac-tool">siros-wrpac-tool</a>'
 # What the CA's own tool used to publish as trust lists. Trust lists now come
 # from tsl-tool (trust-lists/); a stale copy in deployment/public is not served.
+VALID_UNTIL = "Valid Until"
+SIGNER_PEM = "trust-lists/signer.pem"
 RETIRED = ("lote.json", "lote.json.jws", "lote.jws", "tsl.xml")
 
 
@@ -309,7 +311,7 @@ def main():
         f"  <h1>{esc(host)}</h1>\n"
         f'  <p class="subtitle">{about}</p>\n'
         "  <h2>Registered Parties</h2>\n"
-        + table(["Party", "Identifier", "Status", "Valid Until"], rows) + "\n"
+        + table(["Party", "Identifier", "Status", VALID_UNTIL], rows) + "\n"
         "  <p>Each party's page is at <code>/clients/&lt;id&gt;/</code>, with its certificates at fixed paths"
         " below it: <code>wrpac.pem</code>, <code>chain.pem</code>, <code>wrprc.jwt</code> and"
         f" <code>verifier_info.json</code>. {link('/clients/index.json', 'clients/index.json')} lists every party.</p>\n"
@@ -338,7 +340,7 @@ def main():
             rows.append([f'<a href="/{name}" download><code>{name}</code></a>',
                          f"<strong>{what}</strong><br>{esc(openssl(p, '-subject'))}",
                          use, small_code(fingerprint(p)), esc(openssl(p, "-enddate"))])
-        content += table(["Certificate", "Subject", "Role", "SHA-256 Fingerprint", "Valid Until"], rows)
+        content += table(["Certificate", "Subject", "Role", "SHA-256 Fingerprint", VALID_UNTIL], rows)
     else:
         content += "  <p>The CA has not been set up yet.</p>"
     page(f"{OUT}/ca/index.html", f"Certificate Authority — {host}", "ca", content)
@@ -363,14 +365,14 @@ def main():
             " certificates in the WRPAC providers list and registration certificates in the WRPRC providers list.</p>\n"
             + table(["List", "Entities", "Next Update", "Files"], rows) + "\n"
         )
-        if os.path.isfile("trust-lists/signer.pem"):
-            shutil.copy("trust-lists/signer.pem", f"{OUT}/trust-lists/signer.pem")
-            p = "trust-lists/signer.pem"
+        if os.path.isfile(SIGNER_PEM):
+            shutil.copy(SIGNER_PEM, f"{OUT}/{SIGNER_PEM}")
+            p = SIGNER_PEM
             content += (
                 "  <h2>List Signer</h2>\n"
                 "  <p>The signed lists (<code>.json.jws</code> and <code>.xml</code>) verify against this certificate.</p>\n"
-                + table(["Certificate", "SHA-256 Fingerprint", "Valid Until"],
-                        [[f'<a href="/trust-lists/signer.pem" download><code>signer.pem</code></a>',
+                + table(["Certificate", "SHA-256 Fingerprint", VALID_UNTIL],
+                        [['<a href="/trust-lists/signer.pem" download><code>signer.pem</code></a>',
                           small_code(fingerprint(p)), esc(openssl(p, "-enddate"))]])
             )
         page(f"{OUT}/trust-lists/index.html", f"Trust Lists — {host}", "trust-lists", content)
