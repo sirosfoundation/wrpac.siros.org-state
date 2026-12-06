@@ -1,0 +1,70 @@
+<ListOfTrustedEntities xmlns="http://uri.etsi.org/019602/v1#" LOTETag="http://uri.etsi.org/019602/LOTETag">
+  <ListAndSchemeInformation>
+    <LoTEVersionIdentifier>1</LoTEVersionIdentifier>
+    <LoTESequenceNumber>2</LoTESequenceNumber>
+    <LoTEType>http://uri.etsi.org/19602/LoTEType/EUWRPACProvidersList</LoTEType>
+    <SchemeOperatorName>
+      <Name xml:lang="en">SIROS Foundation</Name>
+    </SchemeOperatorName>
+    <SchemeOperatorAddress>
+      <PostalAddresses>
+        <PostalAddress xml:lang="en">
+          <StreetAddress>c/o SIROS Foundation</StreetAddress>
+          <Locality>Stockholm</Locality>
+          <CountryName>SE</CountryName>
+        </PostalAddress>
+      </PostalAddresses>
+      <ElectronicAddress>
+        <URI xml:lang="en">mailto:info@siros.org</URI>
+      </ElectronicAddress>
+    </SchemeOperatorAddress>
+    <SchemeName>
+      <Name xml:lang="en">SIROS WRPAC Providers (wrpac.siros.org pilot)</Name>
+    </SchemeName>
+    <SchemeInformationURI>
+      <URI xml:lang="en">https://wrpac.siros.org/trust-lists/</URI>
+    </SchemeInformationURI>
+    <StatusDeterminationApproach>http://uri.etsi.org/19602/WRPACProvidersList/StatusDetn/EU</StatusDeterminationApproach>
+    <SchemeTypeCommunityRules>
+      <URI xml:lang="en">http://uri.etsi.org/19602/WRPACProvidersList/schemerules/EU</URI>
+    </SchemeTypeCommunityRules>
+    <SchemeTerritory>SE</SchemeTerritory>
+    <PolicyOrLegalNotice>
+      <LoTELegalNotice xml:lang="en">Pilot list for testing wallet-relying party certificates issued by wrpac.siros.org.</LoTELegalNotice>
+    </PolicyOrLegalNotice>
+    <ListIssueDateTime>2026-12-06T16:02:31Z</ListIssueDateTime>
+    <NextUpdate>
+      <dateTime>2027-06-04T16:02:31Z</dateTime>
+    </NextUpdate>
+    <DistributionPoints>
+      <URI>https://wrpac.siros.org/trust-lists/siros-wrpac-providers.xml</URI>
+    </DistributionPoints>
+  </ListAndSchemeInformation>
+  <TrustedEntitiesList>
+    <TrustedEntity>
+      <TrustedEntityInformation>
+        <TEName>
+          <Name xml:lang="en">SIROS Access CA</Name>
+        </TEName>
+        <TEInformationURI>
+          <URI xml:lang="en">https://wrpac.siros.org/</URI>
+        </TEInformationURI>
+      </TrustedEntityInformation>
+      <TrustedEntityServices>
+        <TrustedEntityService>
+          <ServiceInformation>
+            <ServiceTypeIdentifier>http://uri.etsi.org/19602/SvcType/WRPAC/Issuance</ServiceTypeIdentifier>
+            <ServiceName>
+              <Name xml:lang="en">Access certificate issuance</Name>
+            </ServiceName>
+            <ServiceDigitalIdentity>
+              <DigitalId>
+                <X509Certificate>MIIBxzCCAW2gAwIBAgIQWPGil6H9PwxIF0Jw9VbWJzAKBggqhkjOPQQDAjBCMQswCQYDVQQGEwJTRTEZMBcGA1UEChMQU0lST1MgRm91bmRhdGlvbjEYMBYGA1UEAxMPU0lST1MgQWNjZXNzIENBMB4XDTI2MTIwNDIzNDUzNVoXDTM2MTIwMjAwNDUzNVowQjELMAkGA1UEBhMCU0UxGTAXBgNVBAoTEFNJUk9TIEZvdW5kYXRpb24xGDAWBgNVBAMTD1NJUk9TIEFjY2VzcyBDQTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABMCMbs2F4pXfSOC64ReVdvO5ddeMiGmNvlwd7pejnOfnLVK1zXYa/6M2yHxUrgzP/71fFOr6hss9nUgrHgKVF76jRTBDMA4GA1UdDwEB/wQEAwIBBjASBgNVHRMBAf8ECDAGAQH/AgEAMB0GA1UdDgQWBBRHoBhQT0QRQqdZ7mFd1tjppUYcHDAKBggqhkjOPQQDAgNIADBFAiBRGPuNzHTNPwJ1qwlehq8qtHs2PqQcu0hRtzaegTl+ygIhAM63TI2eksnF0oYXRBpXbyIw0CT86vKwa1P6jGrKALYt</X509Certificate>
+              </DigitalId>
+            </ServiceDigitalIdentity>
+          </ServiceInformation>
+        </TrustedEntityService>
+      </TrustedEntityServices>
+    </TrustedEntity>
+  </TrustedEntitiesList>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="5688ab411c7260234619cd8b9474fe9f"><ds:SignedInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#ecdsa-sha256"/><ds:Reference Id="r-doc-5688ab411c7260234619cd8b9474fe9f" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>hjrqQEOLJgxtm20HoGIC3eEFe33FHL/RXRYH+sKd5cI=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-5688ab411c7260234619cd8b9474fe9f"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>FS7UOYBRkMHg+HUTSqrh6PL5yz2QTp+Bv3/r6DL/1n8=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>1ommk69R1uvLgUoqWNvlnU1qy2DXXFf5ElgSm0x1//AJ8Y4oXlSXkx75VjNkqxP32H+2z4IouM67Uop5BAAX4w==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIBlzCCAT6gAwIBAgIQPWcZp88vHDdcG9zKwIbNDzAKBggqhkjOPQQDAjAsMSowKAYDVQQDEyF3cnBhYy5zaXJvcy5vcmcgVHJ1c3QgTGlzdCBTaWduZXIwHhcNMjYxMjA2MTE1MDMxWhcNMzYxMjAzMTI1MDMxWjAsMSowKAYDVQQDEyF3cnBhYy5zaXJvcy5vcmcgVHJ1c3QgTGlzdCBTaWduZXIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAATkbH334Fiac4uSzfiFRHmvAjwPEbpBvwdgdfezx0po0+QxbDnic0kpIyEe0FIudTKuK98uPvrqYvouWvgbtpgBo0IwQDAOBgNVHQ8BAf8EBAMCAYYwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQU+bqZZoTwr+wDE27Zh3C/KOpqBvEwCgYIKoZIzj0EAwIDRwAwRAIgMGF3PkJzkNwGAx8V7krmPO/7tYEWcWGzKtN2VtHDdiICIHx84ged5QArlE11SHUtwtB4biACYcQaltaywppEn32t</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#5688ab411c7260234619cd8b9474fe9f"><xades:SignedProperties Id="xades-5688ab411c7260234619cd8b9474fe9f"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-06T16:02:31Z</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>oCFABrMcG3r7Fbucz8LOtmalLymakA0MLSva1FFPwBg=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=wrpac.siros.org Trust List Signer</ds:X509IssuerName><ds:X509SerialNumber>81618234674772536460785751042696858895</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#r-doc-5688ab411c7260234619cd8b9474fe9f"><xades:MimeType>text/xml</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ListOfTrustedEntities>

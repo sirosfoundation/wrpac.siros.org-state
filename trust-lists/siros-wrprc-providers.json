@@ -1,0 +1,115 @@
+{
+  "LoTE": {
+    "ListAndSchemeInformation": {
+      "LoTEVersionIdentifier": 1,
+      "LoTESequenceNumber": 2,
+      "LoTEType": "http://uri.etsi.org/19602/LoTEType/EUWRPRCProvidersList",
+      "SchemeOperatorName": [
+        {
+          "lang": "en",
+          "value": "SIROS Foundation"
+        }
+      ],
+      "SchemeOperatorAddress": {
+        "SchemeOperatorPostalAddress": [
+          {
+            "lang": "en",
+            "StreetAddress": "c/o SIROS Foundation",
+            "Locality": "Stockholm",
+            "Country": "SE"
+          }
+        ],
+        "SchemeOperatorElectronicAddress": [
+          {
+            "lang": "en",
+            "uriValue": "mailto:info@siros.org"
+          }
+        ]
+      },
+      "SchemeName": [
+        {
+          "lang": "en",
+          "value": "SIROS WRPRC Providers (wrpac.siros.org pilot)"
+        }
+      ],
+      "SchemeInformationURI": [
+        {
+          "lang": "en",
+          "uriValue": "https://wrpac.siros.org/trust-lists/"
+        }
+      ],
+      "StatusDeterminationApproach": "http://uri.etsi.org/19602/WRPRCrovidersList/StatusDetn/EU",
+      "SchemeTypeCommunityRules": [
+        {
+          "lang": "en",
+          "uriValue": "http://uri.etsi.org/19602/WRPRCProvidersList/schemerules/EU"
+        }
+      ],
+      "SchemeTerritory": "SE",
+      "PolicyOrLegalNotice": [
+        {
+          "LoTELegalNotice": "Pilot list for testing wallet-relying party certificates issued by wrpac.siros.org."
+        }
+      ],
+      "ListIssueDateTime": "2026-12-06T16:02:32Z",
+      "NextUpdate": "2027-06-04T16:02:32Z",
+      "DistributionPoints": [
+        "https://wrpac.siros.org/trust-lists/siros-wrprc-providers.xml"
+      ]
+    },
+    "TrustedEntitiesList": [
+      {
+        "TrustedEntityInformation": {
+          "TEName": [
+            {
+              "lang": "en",
+              "value": "SIROS Registration Certificate Provider"
+            }
+          ],
+          "TEAddress": {
+            "TEPostalAddress": [
+              {
+                "lang": "",
+                "StreetAddress": "c/o SIROS Foundation",
+                "Locality": "Stockholm",
+                "Country": "SE"
+              }
+            ],
+            "TEElectronicAddress": [
+              {
+                "lang": "",
+                "uriValue": "mailto:info@siros.org"
+              }
+            ]
+          },
+          "TEInformationURI": [
+            {
+              "lang": "en",
+              "uriValue": "https://wrpac.siros.org/"
+            }
+          ]
+        },
+        "TrustedEntityServices": [
+          {
+            "ServiceInformation": {
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "Registration certificate issuance"
+                }
+              ],
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "MIICbDCCAhOgAwIBAgIQaRVVa4du4zknF/BMiDW5VTAKBggqhkjOPQQDAjBCMQswCQYDVQQGEwJTRTEZMBcGA1UEChMQU0lST1MgRm91bmRhdGlvbjEYMBYGA1UEAxMPU0lST1MgQWNjZXNzIENBMB4XDTI2MTIwNDIzNDUzNVoXDTM2MTIwMjAwNDUzNVowdDELMAkGA1UEBhMCU0UxGTAXBgNVBAoTEFNJUk9TIEZvdW5kYXRpb24xMDAuBgNVBAMTJ1NJUk9TIFJlZ2lzdHJhdGlvbiBDZXJ0aWZpY2F0ZSBQcm92aWRlcjEYMBYGA1UEYRMPTlRSU0UtUkVHSVNUUkFSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5IkCw1SHxXclwXXG3nbmnCfq6mDYpgcFVWHalgrVBh3Bt0nfiuBRy+WDk1zHI2InqsbDl1Gj1U4PxDJYJbCYOaOBuDCBtTAOBgNVHQ8BAf8EBAMCBsAwDAYDVR0TAQH/BAIwADAfBgNVHSMEGDAWgBRHoBhQT0QRQqdZ7mFd1tjppUYcHDAsBgNVHREEJTAjhiFodHRwczovL3dycGFjLnNpcm9zLm9yZy9yZWdpc3RyYXIwFAYDVR0gBA0wCzAJBgcEAIvsRgECMDAGA1UdHwQpMCcwJaAjoCGGH2h0dHBzOi8vd3JwYWMuc2lyb3Mub3JnL2NybC5kZXIwCgYIKoZIzj0EAwIDRwAwRAIgCtHz4vZUvGrOgyz5wSNE2LPftnzwu1veddzo0dOAdCYCIBjnlTgPqKxs4Davl8mp8KtcmFtXtilOM7UECu97mdcj"
+                  }
+                ]
+              },
+              "ServiceTypeIdentifier": "http://uri.etsi.org/19602/SvcType/WRPRC/Issuance"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
