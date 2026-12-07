@@ -2,7 +2,7 @@
   "LoTE": {
     "ListAndSchemeInformation": {
       "LoTEVersionIdentifier": 1,
-      "LoTESequenceNumber": 2,
+      "LoTESequenceNumber": 3,
       "LoTEType": "http://uri.etsi.org/19602/LoTEType/EUWRPACProvidersList",
       "SchemeOperatorName": [
         {
@@ -51,8 +51,8 @@
           "LoTELegalNotice": "Pilot list for testing wallet-relying party certificates issued by wrpac.siros.org."
         }
       ],
-      "ListIssueDateTime": "2026-12-06T16:02:31Z",
-      "NextUpdate": "2027-06-04T16:02:31Z",
+      "ListIssueDateTime": "2026-12-07T13:47:58Z",
+      "NextUpdate": "2027-06-05T13:47:58Z",
       "DistributionPoints": [
         "https://wrpac.siros.org/trust-lists/siros-wrpac-providers.xml"
       ]
